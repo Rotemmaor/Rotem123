@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>טופס הצטרפות לביטוח</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js"></script>
+</head>
+<body>
+  <div class="form-card">
+    <h1>הצטרפות לביטוח דירה</h1>
+
+    <form id="signup-form">
+      <label for="name">שם מלא</label>
+      <input type="text" id="fullname" name="name" required>
+
+      <label for="phone">טלפון</label>
+      <input type="tel" id="phone" name="phone" required>
+
+      <label for="email">אימייל</label>
+      <input type="email" id="phone" name="email" required>
+
+      <label for="age">גיל</label>
+      <input type="number" id="age" name="age">
+
+      <p class="terms">אני מאשר/ת את תנאי השימוש
+
+      <button type="submit" class="submit-btn">שליחה</button>
+    </from>
+
+    <p id="message"></p>
+  </div>
+</body>
+</html>
